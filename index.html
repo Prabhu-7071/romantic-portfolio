@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Baby, My Forever Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div id="floating-hearts"></div>
+    
+    <!-- Floating Music Player -->
+    <div id="music-player" class="floating-music-player">
+        <button id="music-toggle" class="music-btn">
+            <span class="heart-icon">💖</span>
+        </button>
+        <div class="music-info">
+            <span id="song-title">Love Song</span>
+        </div>
+        <audio id="background-audio" loop>
+            <source src="audio/love.mp3" type="audio/wav">
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-links">
+            <a href="#intro" class="nav-link">Home</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#timeline" class="nav-link">Timeline</a>
+            <a href="#games" class="nav-link">Games</a>
+            <a href="#diary" class="nav-link">Diary</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </nav>
+
+    <!-- Landing Page -->
+    <section id="intro" class="section intro-section">
+        <div class="container">
+            <h1 id="main-title" class="main-title">My Baby, My Forever Love ❤️</h1>
+            <div id="typewriter" class="typewriter"></div>
+            <div class="sparkles-container">
+                <canvas id="sparkles-canvas"></canvas>
+            </div>
+            <button class="explore-btn" onclick="scrollToSection('#gallery')">
+                Explore Our Journey 💕
+            </button>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title">Beautiful Memories, Baby 📸💖</h2>
+            <div class="gallery-slider">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <img src="images/bg3.jpg" alt="My Baby" width="auto" height="400">
+                            <p class="slide-caption">“Baby, I still remember our first chat — it felt like I had known you forever.”</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="images/bg2.jpg" alt="My Baby" width="auto" height="400">
+                            <p class="slide-caption">“Our first call is something I’ll never forget — your voice felt like music to my heart, Baby"</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="images/bg.jpg" alt="My Baby" width="auto" height="400">
+                            <p class="slide-caption">“Baby, our first video call was like magic — your smile, your eyes, everything felt so real and close.”</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="images/bg4.jpg" alt="My Baby" width="auto" height="400">
+                            <p class="slide-caption">Every moment with Baby is special and unforgettable</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" onclick="changeSlide(-1)">❮</button>
+                <button class="slider-btn next-btn" onclick="changeSlide(1)">❯</button>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Timeline -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our Journey Together, Baby 🌟</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">A magical day</div>
+                    <div class="timeline-content">
+                        <h3>First Chat</h3>
+                        <p>“Baby, I still remember our first chat — it felt like I had known you forever.” ❤️</p>
+                        <div class="memory-hearts"></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Hearts connected</div>
+                    <div class="timeline-content">
+                        <h3>First Call </h3>
+                        <p>“Our first call is something I’ll never forget — your voice felt like music to my heart, Baby" 💕</p>
+                        <div class="memory-hearts"></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Perfect evening</div>
+                    <div class="timeline-content">
+                        <h3>First Video Call</h3>
+                        <p>“Baby, our first video call was like magic — your smile, your eyes, everything felt so real and close.” ✨ </p>
+                        <div class="memory-hearts"></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Every day</div>
+                    <div class="timeline-content">
+                        <h3>Special Moments</h3>
+                        <p>Every moment with Baby is special and unforgettable 💖</p>
+                        <div class="memory-hearts"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Constellation Canvas -->
+    <section id="constellation" class="section constellation-section">
+        <div class="container">
+            <h2 class="section-title">Written in the Stars: Amisha 🌌</h2>
+            <div class="constellation-container">
+                <canvas id="constellation-canvas"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="section games-section">
+        <div class="container">
+            <h2 class="section-title">Fun With My Baby 🎮💕</h2>
+            
+            <!-- Love Calculator -->
+            <div class="game-card">
+                <h3>Love Calculator 💖</h3>
+                <div class="love-calculator">
+                    <input type="text" id="name1" placeholder="My name" value="Me">
+                    <span class="plus-sign">+</span>
+                    <input type="text" id="name2" placeholder="Baby's name" value="Amisha">
+                    <button onclick="calculateLove()" class="calc-btn">Calculate Love ❤️</button>
+                    <div id="love-result" class="love-result"></div>
+                </div>
+            </div>
+
+            <!-- Catch Hearts Game -->
+            <div class="game-card">
+                <h3>Catch My Heart 💕</h3>
+                <div class="heart-game">
+                    <div class="game-stats">
+                        <span>Score: <span id="score">0</span></span>
+                        <button id="start-game" onclick="startHeartGame()">Start Game</button>
+                    </div>
+                    <canvas id="heart-game-canvas"></canvas>
+                    <div id="game-message" class="game-message"></div>
+                </div>
+            </div>
+
+            <!-- Stone Crusher -->
+            <div class="game-card">
+                <h3>Love Crusher 💎❤️</h3>
+                <div class="crusher-game">
+                    <div id="stone-block" class="stone-block" onclick="crushStone()">
+                        <span>Click to break with love!</span>
+                    </div>
+                    <div id="crusher-message" class="crusher-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anniversary Celebration -->
+    <section id="anniversary" class="section anniversary-section">
+        <div class="container">
+            <h2 class="section-title">Our Time Together, Baby 🎉</h2>
+            <div class="celebration-card">
+                <div class="countdown-timer">
+                    <div class="timer-display">
+                        <div class="time-unit">
+                            <span id="days">0</span>
+                            <label>Days</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">0</span>
+                            <label>Hours</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">0</span>
+                            <label>Minutes</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="seconds">0</span>
+                            <label>Seconds</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="celebration-message">
+                    <p>Happy Anniversary Baby 💕 You complete me.</p>
+                </div>
+                <canvas id="fireworks-canvas"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Diary -->
+    <section id="diary" class="section diary-section">
+        <div class="container">
+            <h2 class="section-title">Love Notes for Baby 💌</h2>
+            
+            <!-- Daily Love Quotes -->
+            <div class="diary-card">
+                <h3>Daily Love Quote 🌹</h3>
+                <div class="quote-display">
+                    <p id="daily-quote" class="love-quote"></p>
+                    <button onclick="generateNewQuote()" class="new-quote-btn">New Quote 💕</button>
+                </div>
+            </div>
+
+            <!-- Love Diary -->
+            <div class="diary-card">
+                <h3>My Notes for Baby 📝</h3>
+                <div class="diary-input">
+                    <textarea id="new-note" placeholder="Write a sweet note for Baby..."></textarea>
+                    <button onclick="addNote()" class="add-note-btn">Add Note 💖</button>
+                </div>
+                <div id="notes-container" class="notes-container"></div>
+            </div>
+
+            <!-- Wish Jar -->
+            <div class="diary-card">
+                <h3>Wish Jar for Baby 🌟</h3>
+                <div class="wish-jar" onclick="addWish()">
+                    <div class="jar-glow"></div>
+                    <span>Click to add a wish! ✨</span>
+                </div>
+                <div id="wishes-display" class="wishes-display"></div>
+            </div>
+
+            <!-- Compliments Generator -->
+            <div class="diary-card">
+                <h3>Daily Compliment for Baby 🥰</h3>
+                <div class="compliment-display">
+                    <p id="daily-compliment" class="compliment-text"></p>
+                    <button onclick="generateCompliment()" class="compliment-btn">New Compliment 😍</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chat -->
+    <section id="chat" class="section chat-section">
+        <div class="container">
+            <h2 class="section-title">Chat with Baby's Heart 💬</h2>
+            <div class="chat-container">
+                <div id="chat-messages" class="chat-messages"></div>
+                <div class="chat-input">
+                    <input type="text" id="chat-text" placeholder="Type a message for Baby...">
+                    <button onclick="sendMessage()" class="send-btn">Send 💕</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Progress -->
+    <section class="section progress-section">
+        <div class="container">
+            <h2 class="section-title">My Love Keeps Growing 📈💕</h2>
+            <div class="love-progress-container">
+                <div class="progress-bar">
+                    <div id="love-progress" class="progress-fill"></div>
+                </div>
+                <p class="progress-text">My love for Baby: Infinite% and growing every second! ∞❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secret Code Game -->
+    <section class="section secret-section">
+        <div class="container">
+            <h2 class="section-title">Secret Message 🔐</h2>
+            <div class="secret-game">
+                <p>Type the secret code to unlock a special message...</p>
+                <p class="hint">Hint: It's your nickname! (B-A-B-Y)</p>
+                <div id="secret-display" class="secret-display"></div>
+                <div id="secret-message" class="secret-message hidden">
+                    <h3>🎉 You unlocked my heart! 💖</h3>
+                    <p>Baby, you hold the key to my heart and always will! 🗝️❤️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Gift Page -->
+    <section id="surprise" class="section surprise-section hidden">
+        <div class="container">
+            <h2 class="section-title">Surprise Gift for Baby! 🎁</h2>
+            <div class="gift-container">
+                <div class="love-letter">
+                    <h3>A Digital Gift Card Just for You! 💖</h3>
+                    <div class="gift-card">
+                        <h4>🎫 FREE HUGS FOREVER 🤗</h4>
+                        <p>Valid: Forever and Always</p>
+                        <p>Redeemable: Anytime, Anywhere</p>
+                        <p>From: Your Loving Boyfriend</p>
+                        <p>To: My Beautiful Baby Amisha</p>
+                    </div>
+                    <div class="love-poem">
+                        <h4>A Poem for My Baby 🌹</h4>
+                        <div class="poem-text">
+                            <p>In your smile, I find my peace,</p>
+                            <p>In your eyes, my love's increase.</p>
+                            <p>Baby, you're my everything,</p>
+                            <p>The joy that makes my heart sing.</p>
+                            <p>Forever yours, forever true,</p>
+                            <p>My heart belongs only to you. 💕</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Love Letter -->
+    <section id="finale" class="section finale-section">
+        <div class="container">
+            <h2 class="section-title">From My Heart to Yours, Baby 💌</h2>
+            <div class="final-letter">
+                <div class="letter-content">
+                    <p class="final-message">
+                        "Baby, this website is not just code, it's my heart written in pixels 💕"
+                    </p>
+                    <p class="letter-text">
+                        Every line of code represents a heartbeat for you, every animation shows how you make my world dance with joy. 
+                        This digital love letter will live forever on the internet, just like my love for you will live forever in my heart.
+                    </p>
+                    <p class="signature">
+                        Forever yours,<br>
+                        Your loving boyfriend ❤️
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Hidden Heart -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 Made with 💖 for my Baby Amisha</p>
+            <div id="hidden-heart" class="hidden-heart" onclick="unlockSurprise()">
+                💖
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Canvas for Heart Particles -->
+    <canvas id="heart-particles-canvas"></canvas>
+
+    <!-- Password Modal -->
+    <div id="password-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Enter Password to Continue 🔒</h3>
+            <input type="password" id="password-input" placeholder="Enter password...">
+            <button onclick="checkPassword()" class="modal-btn">Submit 💕</button>
+            <button onclick="closeModal()" class="modal-btn secondary">Cancel</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
